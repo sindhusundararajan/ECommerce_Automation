@@ -1,0 +1,28 @@
+{
+    "valid_users": {
+        "standard": {
+            "username": "standard_user",
+            "password": "secret_sauce",
+            "can_login": true
+        },
+        "problem": {
+            "username": "problem_user",
+            "password": "secret_sauce",
+            "can_login": true
+        }
+    },
+    "invalid_users": {
+        "locked_out": {
+            "username": "locked_out_user",
+            "password": "secret_sauce",
+            "can_login": false,
+            "expected_error": "Sorry, this user has been locked out."
+        },
+        "wrong_password": {
+            "username": "standard_user",
+            "password": "ecret_sauce",
+            "can_login": false,
+            "expected_error": "Username and Password doesnt match any user."
+        }
+    }
+}
